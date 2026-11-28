@@ -1,7 +1,10 @@
+import AgeCounter from "@/components/reusable/AgeCounter";
+import GitHubStats from "@/components/reusable/GitHubStats";
+
 export default function About() {
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-0">
-      <div className="flex flex-col lg:flex-row gap-12 items-center">
+      <div className="flex flex-col gap-10">
         <div className="w-full lg:flex-1 space-y-8">
           <h2
             className="text-3xl sm:text-4xl font-bold flex items-center gap-3"
@@ -56,7 +59,7 @@ export default function About() {
           </div>
         </div>
 
-        <aside className="w-full lg:w-[340px] flex flex-col gap-4">
+        <aside className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="p-6 rounded-2xl bg-accent/5 border border-accent/10">
             <h3 className="text-sm font-mono text-accent uppercase tracking-widest mb-2 font-bold">
               Education
@@ -97,6 +100,8 @@ export default function About() {
               </li>
             </ul>
           </div>
+          <AgeCounter />
+          <GitHubStats />
         </aside>
       </div>
     </div>
