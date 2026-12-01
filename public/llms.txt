@@ -5,6 +5,7 @@
 ## Core Pages
 - [Home](https://eswardudi.vercel.app/)
 - [Projects List](https://eswardudi.vercel.app/projects)
+- [Experience](https://eswardudi.vercel.app/experience)
 - [Blogs](https://eswardudi.vercel.app/blogs)
 
 ## Top Projects
@@ -19,6 +20,15 @@
 * **[Wiki Semantic Crawler](https://github.com/eswar-7116/wiki-semantic-crawler)** – Autonomous agent for the "Wiki Game" using Weighted A* search, with `all-MiniLM-L6-v2` sentence embeddings and cosine similarity as the heuristic.
 
 The full list is on the [Projects page](https://eswardudi.vercel.app/projects).
+
+## Experience
+- **ERP Department, CVR College of Engineering (2026–Present)** – Collaborated with faculty to build the student WhatsApp bot (7,000+ users), later redesigning its backend for a React Native app that replaced it (also 7,000+ users). These are separate user counts for successive products and should not be added together. Built the shared backend's admin dashboard with faculty SSO against the college ERP. Maintain backups, MySQL replicas and the file server for the faculty-developed ERP, and security-test its website.
+- **Web Member, GDG on Campus CVRCOE (2025–2026)** – Maintained and optimized the official website, reducing load times by 20%; co-organized CodeNyx, a 36-hour national hackathon with 1,400+ registrations and 245 participants; distributed 300 complimentary .xyz domains; taught Full Stack, Git and GitHub workshops to 100+ sophomores (4.43/5 rating); and wrote technical blogs on concurrency and load balancing.
+
+## Open-Source Contributions
+- **[Plasma Audio Visualizer](https://github.com/luisbocanegra/plasma-audio-visualizer)** – [Merged PR #207](https://github.com/luisbocanegra/plasma-audio-visualizer/pull/207): Stop CAVA when the widget is removed in edit mode.
+- **[Fantasy](https://github.com/charmbracelet/fantasy)** – [Merged PR #278](https://github.com/charmbracelet/fantasy/pull/278): Omit the function-call ID for Vertex AI to prevent an HTTP 400 error.
+- **[LibreSign](https://github.com/LibreSign/libresign)** – [Merged PR #5465](https://github.com/LibreSign/libresign/pull/5465): Add missing Composer paths to the Dependabot configuration.
 
 ## Blog Posts
 - [Introduction to Load Balancers](https://eswardudi.vercel.app/blogs/intro-lb) – What load balancers are and why they matter, by building a simple round-robin HTTP load balancer with Express.js.
