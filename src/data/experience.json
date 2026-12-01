@@ -1,0 +1,59 @@
+{
+  "workExperience": [
+    {
+      "organization": "CVR College of Engineering",
+      "role": "ERP Department",
+      "fromYear": "2026",
+      "toYear": "Present",
+      "summary": "Built student-facing products with college faculty and help maintain the infrastructure around the faculty-developed ERP.",
+      "highlights": [
+        "Built a WhatsApp student bot used by 7,000+ students. It was the original service and is now inactive.",
+        "Later redesigned its backend for a React Native app that replaced the bot and also served 7,000+ users; these are separate user counts, not a combined total.",
+        "The shared backend also runs an admin dashboard; faculty sign in through SSO against the college ERP without a separate login.",
+        "Maintain backups, MySQL database replicas, and the file server for the faculty-developed main ERP; security-test its website and report integration and security issues."
+      ]
+    },
+    {
+      "organization": "GDG on Campus CVRCOE",
+      "role": "Web Member",
+      "fromYear": "2025",
+      "toYear": "2026",
+      "summary": "Worked across the community's web platform, technical education, and flagship hackathon.",
+      "highlights": [
+        "Maintained the official GDG CVR website and improved frontend performance and SEO, reducing load times by 20%.",
+        "Co-organized CodeNyx, a 36-hour national hackathon with 1,400+ registrations and 245 participants; coordinated logistics and distributed 300 complimentary .xyz domains for cloud deployment.",
+        "Taught Full Stack, Git, and GitHub workshops to 100+ sophomores, earning a 4.43/5 rating; 75.4% praised the clarity of explanations.",
+        "Wrote technical blogs about concurrency models and load balancing, and fixed media rendering issues on the TTPOC website."
+      ]
+    }
+  ],
+  "openSource": [
+    {
+      "repository": "Plasma Audio Visualizer",
+      "repositoryUrl": "https://github.com/luisbocanegra/plasma-audio-visualizer",
+      "number": 207,
+      "pullRequest": "https://github.com/luisbocanegra/plasma-audio-visualizer/pull/207",
+      "title": "Stop CAVA when the widget is removed in edit mode",
+      "description": "Fixed the CAVA process lifecycle when removing the widget while in edit mode.",
+      "status": "Merged"
+    },
+    {
+      "repository": "Fantasy",
+      "repositoryUrl": "https://github.com/charmbracelet/fantasy",
+      "number": 278,
+      "pullRequest": "https://github.com/charmbracelet/fantasy/pull/278",
+      "title": "Fix Vertex AI function-call errors",
+      "description": "Omitted the function-call ID for Vertex AI to prevent an HTTP 400 error.",
+      "status": "Merged"
+    },
+    {
+      "repository": "LibreSign",
+      "repositoryUrl": "https://github.com/LibreSign/libresign",
+      "number": 5465,
+      "pullRequest": "https://github.com/LibreSign/libresign/pull/5465",
+      "title": "Add missing Composer paths to Dependabot config",
+      "description": "Updated Dependabot configuration to include missing Composer paths.",
+      "status": "Merged"
+    }
+  ]
+}

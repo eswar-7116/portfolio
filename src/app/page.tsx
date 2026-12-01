@@ -2,6 +2,7 @@ import Hero from "@/components/layout/Hero";
 import About from "@/components/layout/About";
 import Skills from "@/components/layout/Skills";
 import Projects from "@/components/layout/Projects";
+import Experience from "@/components/layout/Experience";
 import Blogs from "@/components/layout/Blogs";
 import Contact from "@/components/layout/Contact";
 import Footer from "@/components/layout/Footer";
@@ -94,6 +95,14 @@ export default function Home() {
           aria-labelledby="projects-heading"
         >
           <Projects />
+        </section>
+
+        <section
+          id="experience"
+          className="scroll-mt-32"
+          aria-labelledby="experience-heading"
+        >
+          <Experience />
         </section>
 
         {/* Blogs */}
