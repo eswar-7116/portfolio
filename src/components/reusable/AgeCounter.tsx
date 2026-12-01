@@ -1,5 +1,4 @@
 "use client";
-import { Cake } from "lucide-react";
 
 import NumberFlow from "@number-flow/react";
 import { useEffect, useState } from "react";
@@ -39,7 +38,16 @@ export default function AgeCounter() {
         /Life
       </h3>
       <div className="flex items-start gap-3">
-        <Cake size={18} strokeWidth={1.5} className="mt-0.5 text-foreground/60" aria-hidden="true" />
+        <span
+          className="mt-0.5 text-lg leading-none"
+          style={{
+            fontFamily:
+              '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif',
+          }}
+          aria-hidden="true"
+        >
+          🎂
+        </span>
         <div>
           <p className="text-base font-medium tabular-nums">
             {age === null ? (

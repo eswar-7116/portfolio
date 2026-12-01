@@ -60,7 +60,7 @@ export default function About() {
         </div>
 
         <aside className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="p-6 rounded-2xl bg-accent/5 border border-accent/10">
+          <div className="p-6 rounded-2xl bg-foreground/3 border border-foreground/10">
             <h3 className="text-sm font-mono text-accent mb-2 font-medium">
               Education
             </h3>
