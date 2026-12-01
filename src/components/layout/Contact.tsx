@@ -1,5 +1,10 @@
 import { ArrowUpRight, Mail, MessageCircleQuestion } from "lucide-react";
 import OpenAMAButton from "@/components/ui/OpenAMAButton";
+import {
+  GitHubIcon,
+  LinkedInIcon,
+  TwitterXIcon,
+} from "@/components/reusable/icons";
 
 export default function Contact() {
   return (
@@ -65,6 +70,35 @@ export default function Contact() {
               </span>
             </a>
 
+            <div className="grid grid-cols-3 gap-4">
+              <a
+                href="https://github.com/eswar-7116"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-colors group"
+                aria-label="GitHub"
+              >
+                <GitHubIcon className="text-foreground/60 group-hover:text-accent transition-colors" />
+              </a>
+              <a
+                href="https://linkedin.com/in/eswar-dudi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-colors group"
+                aria-label="LinkedIn"
+              >
+                <LinkedInIcon className="text-foreground/60 group-hover:text-accent transition-colors" />
+              </a>
+              <a
+                href="https://x.com/EswarDudi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-colors group"
+                aria-label="X"
+              >
+                <TwitterXIcon className="text-foreground/60 group-hover:text-accent transition-colors" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
