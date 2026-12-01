@@ -1,4 +1,5 @@
 "use client";
+import { Cake } from "lucide-react";
 
 import NumberFlow from "@number-flow/react";
 import { useEffect, useState } from "react";
@@ -34,15 +35,13 @@ export default function AgeCounter() {
 
   return (
     <div className="p-6 rounded-2xl bg-foreground/3 border border-foreground/10">
-      <h3 className="text-sm font-mono text-accent uppercase tracking-widest mb-3 font-bold">
+      <h3 className="text-sm font-mono text-accent mb-3 font-medium">
         /Life
       </h3>
       <div className="flex items-start gap-3">
-        <span className="text-base" aria-hidden="true">
-          🎂
-        </span>
+        <Cake size={18} strokeWidth={1.5} className="mt-0.5 text-foreground/60" aria-hidden="true" />
         <div>
-          <p className="text-base font-semibold tabular-nums">
+          <p className="text-base font-medium tabular-nums">
             {age === null ? (
               "—"
             ) : (

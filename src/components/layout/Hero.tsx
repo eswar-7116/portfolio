@@ -1,160 +1,82 @@
-"use client";
-
 import Link from "next/link";
-import { useState, useEffect } from "react";
 import {
   GitHubIcon,
   LinkedInIcon,
   TwitterXIcon,
 } from "@/components/reusable/icons";
 import { Mail, MessageCircleQuestion } from "lucide-react";
+import OpenAMAButton from "@/components/ui/OpenAMAButton";
 import { FloatingParticles } from "@/components/models/lazy";
 
-const taglines = [
-  "Loves to break & fix interesting software.",
-  "Computer Science Student.",
-  "Software Engineer.",
-  "Systems Enthusiast.",
-  "Loves automating boring stuff.",
-  "Builds things that scale.",
+const socials = [
+  { href: "https://github.com/eswar-7116", label: "eswar-7116", Icon: GitHubIcon },
+  { href: "https://linkedin.com/in/eswar-dudi", label: "eswar-dudi", Icon: LinkedInIcon },
+  { href: "https://x.com/EswarDudi", label: "EswarDudi", Icon: TwitterXIcon },
 ];
 
 export default function Hero() {
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentIndex((prevIndex) => (prevIndex + 1) % taglines.length);
-    }, 3000);
-
-    return () => clearInterval(interval);
-  }, []);
-
   return (
     <section
-      className="relative min-h-[90svh] flex flex-col items-center justify-center pt-28 pb-12 px-4 sm:px-10 overflow-hidden"
+      className="relative min-h-svh flex items-center pt-32 pb-16 px-4 sm:px-20 overflow-hidden"
       aria-label="Hero Section"
     >
-      {/* Background 3D Particles */}
       <FloatingParticles />
+      <div className="relative z-10 w-full max-w-5xl mx-auto animate-slide-up">
+        <p className="mb-8 inline-flex items-center gap-2 font-mono text-sm text-foreground/70">
+          <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
+          Open to SDE internship and full-time roles
+        </p>
 
-      {/* Background decoration - technical grid pattern */}
-      <div
-        className="absolute inset-0 -z-10 opacity-[0.03] pointer-events-none"
-        style={{
-          backgroundImage: `linear-gradient(var(--accent) 1px, transparent 1px), linear-gradient(90deg, var(--accent) 1px, transparent 1px)`,
-          backgroundSize: "40px 40px",
-        }}
-      ></div>
+        <h1 className="text-5xl sm:text-7xl font-medium tracking-tight mb-6">
+          Eswar Dudi
+        </h1>
 
-      <div className="w-full max-w-5xl z-10">
-        {/* Availability Badge */}
-        <div className="mb-6 animate-slide-down">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-sm font-mono shadow-sm">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
-            </span>
-            Open to SDE internship / full-time roles
-          </span>
-        </div>
+        <p className="text-xl sm:text-2xl text-foreground/85 max-w-2xl mb-4 leading-snug">
+          Software engineer building backend services and distributed systems
+        </p>
 
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-10">
-          <div className="flex-1">
-            {/* Name */}
-            <h1 className="text-5xl sm:text-8xl font-bold mb-4 tracking-tight animate-fade-in">
-              Eswar{" "}
-              <span className="text-accent underline decoration-accent/30 underline-offset-8">
-                Dudi
-              </span>
-            </h1>
+        <p className="font-mono text-sm sm:text-base text-foreground/60 mb-10">
+          <span className="text-accent">$</span> backend · distributed infra ·
+          full-stack
+          <span className="typing-text ml-1" aria-hidden="true">&nbsp;</span>
+        </p>
 
-            {/* Tagline Animation */}
-            <div className="h-12 sm:h-20 mb-6 flex items-center">
-              <div className="typing-container text-base sm:text-2xl md:text-4xl font-mono text-foreground/80">
-                <div className="flex flex-col">
-                  <span
-                    key={currentIndex}
-                    className="typing-text block whitespace-normal sm:whitespace-nowrap"
-                  >
-                    {taglines[currentIndex]}
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* One-liner */}
-            <p className="text-lg sm:text-xl text-foreground/85 mb-10 max-w-2xl font-body italic animate-fade-in">
-              Backend systems &middot; Distributed infrastructure &middot; Full-stack development
-            </p>
-          </div>
-
-          {/* Wiggling Emoji - Desktop only or subtle on mobile */}
-          <div className="hidden lg:block animate-wiggle select-none">
-            <span className="text-8xl sm:text-9xl filter drop-shadow-[0_0_30px_rgba(var(--accent-rgb),0.2)]">
-              👋
-            </span>
-          </div>
-        </div>
-
-        {/* CTAs */}
-        <div className="flex flex-wrap gap-4 mb-12 animate-slide-up">
+        <div className="flex flex-wrap gap-3 mb-12">
           <Link
             href="#contact"
-            className="flex items-center justify-center gap-2 bg-accent text-background px-8 py-3 rounded-lg font-bold hover:bg-accent/90 transition-all hover:scale-[1.02] active:scale-95 min-w-[200px] h-12 shadow-lg shadow-accent/20 shiny-button"
+            className="inline-flex items-center gap-2 h-12 px-6 rounded-lg bg-accent text-background font-medium transition-colors hover:bg-accent/90 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
-            <Mail size={18} /> Request Resume
+            <Mail size={18} strokeWidth={1.5} /> Request resume
           </Link>
-          <button
-            onClick={() => document.getElementById("ama-fab")?.click()}
-            className="flex items-center justify-center gap-2 border border-accent/20 bg-accent/5 backdrop-blur-sm text-accent px-8 py-3 rounded-lg font-bold hover:bg-accent/10 transition-all hover:scale-[1.02] active:scale-95 min-w-[200px] h-12"
-          >
-            <MessageCircleQuestion size={18} /> Ask Me Anything
-          </button>
+          <OpenAMAButton className="inline-flex items-center gap-2 h-12 px-6 rounded-lg border border-foreground/10 text-foreground/85 font-medium transition-colors hover:bg-foreground/5 hover:text-foreground active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <MessageCircleQuestion size={18} strokeWidth={1.5} /> Ask me anything
+          </OpenAMAButton>
         </div>
 
-        {/* Social Links */}
-        <div className="flex flex-wrap gap-6 items-center border-t border-foreground/10 pt-8 animate-fade-in">
-          <a
-            href="https://github.com/eswar-7116"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 text-foreground/80 hover:text-accent transition-all group"
-          >
-            <GitHubIcon className="group-hover:scale-110 transition-transform" />
-            <span className="font-mono text-sm">eswar-7116</span>
-          </a>
-          <a
-            href="https://linkedin.com/in/eswar-dudi"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 text-foreground/80 hover:text-accent transition-all group"
-          >
-            <LinkedInIcon className="group-hover:scale-110 transition-transform" />
-            <span className="font-mono text-sm">eswar-dudi</span>
-          </a>
-          <a
-            href="https://x.com/EswarDudi"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 text-foreground/80 hover:text-accent transition-all group"
-          >
-            <TwitterXIcon className="group-hover:scale-110 transition-transform" />
-            <span className="font-mono text-sm">EswarDudi</span>
-          </a>
-          <a
-            href="mailto:eswardudi06@gmail.com"
-            className="flex items-center gap-2 text-foreground/80 hover:text-accent transition-all group"
-          >
-            <Mail
-              size={20}
-              className="group-hover:scale-110 transition-transform"
-            />
-            <span className="font-mono text-sm truncate">
+        <ul className="flex flex-wrap gap-x-6 gap-y-3 border-t border-foreground/10 pt-6 font-mono text-sm">
+          {socials.map(({ href, label, Icon }) => (
+            <li key={href}>
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-foreground/60 transition-colors hover:text-foreground"
+              >
+                <Icon className="h-4 w-4" />
+                {label}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a
+              href="mailto:eswardudi06@gmail.com"
+              className="inline-flex items-center gap-2 text-foreground/60 transition-colors hover:text-foreground"
+            >
+              <Mail size={16} strokeWidth={1.5} />
               eswardudi06@gmail.com
-            </span>
-          </a>
-        </div>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
   );

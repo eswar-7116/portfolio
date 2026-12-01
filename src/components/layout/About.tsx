@@ -7,11 +7,11 @@ export default function About() {
       <div className="flex flex-col gap-10">
         <div className="w-full lg:flex-1 space-y-8">
           <h2
-            className="text-3xl sm:text-4xl font-bold flex items-center gap-3"
+            className="text-3xl sm:text-4xl font-medium flex items-center gap-3"
             id="about-heading"
           >
-            <span className="text-accent underline decoration-accent/30 underline-offset-8">
-              01.
+            <span className="text-accent/50 font-mono">
+              /
             </span>{" "}
             About
           </h2>
@@ -19,17 +19,17 @@ export default function About() {
           <div className="space-y-6 text-foreground/80 leading-relaxed font-body text-lg">
             <p>
               I&apos;m{" "}
-              <span className="text-foreground font-semibold">Eswar Dudi</span>,
+              <span className="text-foreground font-medium">Eswar Dudi</span>,
               a{" "}
-              <span className="text-accent font-semibold">
+              <span className="text-foreground font-medium">
                 Software Engineer
               </span>{" "}
               focused on backend and&nbsp;
-              <span className="text-accent font-semibold">
+              <span className="text-foreground font-medium">
                 systems engineering
               </span>
               :{" "}
-              <span className="text-accent font-semibold">
+              <span className="text-foreground font-medium">
                 distributed systems
               </span>
               , microservices, cloud-native infrastructure and high-performance
@@ -46,12 +46,12 @@ export default function About() {
             </p>
             <p>
               I&apos;m also a&nbsp;
-              <span className="text-accent font-semibold">
+              <span className="text-foreground font-medium">
                 backend-focused Full Stack Developer
               </span>
               , building scalable web apps with React, Next.js, Node.js and REST
               APIs, and shipping{" "}
-              <span className="text-accent font-semibold">AI integrations</span>{" "}
+              <span className="text-foreground font-medium">AI integrations</span>{" "}
               and agentic AI tools like a terminal coding agent with MCP
               support. I care about how things work underneath, and I benchmark
               performance and scalability instead of guessing at them.
@@ -61,16 +61,16 @@ export default function About() {
 
         <aside className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="p-6 rounded-2xl bg-accent/5 border border-accent/10">
-            <h3 className="text-sm font-mono text-accent uppercase tracking-widest mb-2 font-bold">
+            <h3 className="text-sm font-mono text-accent mb-2 font-medium">
               Education
             </h3>
-            <p className="text-xl font-bold">B.Tech Computer Science</p>
+            <p className="text-xl font-medium">B.Tech Computer Science</p>
             <p className="text-foreground/60">
               CVR College of Engineering, Hyderabad
             </p>
           </div>
           <div className="p-6 rounded-2xl bg-foreground/3 border border-foreground/10">
-            <h3 className="text-sm font-mono text-accent uppercase tracking-widest mb-2 font-bold">
+            <h3 className="text-sm font-mono text-accent mb-2 font-medium">
               Beyond Code
             </h3>
             <ul className="grid grid-cols-1 gap-2 text-foreground/70 font-body">

@@ -10,7 +10,7 @@ export default function SkillGroup({
 }) {
   return (
     <div className="space-y-4">
-      <h3 className="text-xs font-mono text-foreground/60 uppercase tracking-widest font-bold">
+      <h3 className="text-xs font-mono text-foreground/60 font-medium">
         {title}
       </h3>
       <ul className="flex flex-wrap gap-2" role="list">

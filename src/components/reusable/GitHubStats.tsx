@@ -40,7 +40,7 @@ export default async function GitHubStats() {
 
   return (
     <div className="p-6 rounded-2xl bg-foreground/3 border border-foreground/10">
-      <h3 className="text-sm font-mono text-accent uppercase tracking-widest mb-3 font-bold">
+      <h3 className="text-sm font-mono text-accent mb-3 font-medium">
         /GitHub
       </h3>
       <div className="flex items-start gap-3">

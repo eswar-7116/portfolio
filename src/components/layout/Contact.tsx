@@ -1,9 +1,4 @@
 import { ArrowUpRight, Mail, MessageCircleQuestion } from "lucide-react";
-import {
-  GitHubIcon,
-  LinkedInIcon,
-  TwitterXIcon,
-} from "@/components/reusable/icons";
 import OpenAMAButton from "@/components/ui/OpenAMAButton";
 
 export default function Contact() {
@@ -11,11 +6,11 @@ export default function Contact() {
     <div className="max-w-5xl mx-auto px-4 sm:px-0">
       <div className="space-y-12">
         <h2
-          className="text-3xl sm:text-4xl font-bold flex items-center gap-3"
+          className="text-3xl sm:text-4xl font-medium flex items-center gap-3"
           id="contact-heading"
         >
-          <span className="text-accent underline decoration-accent/30 underline-offset-8">
-            05.
+          <span className="text-accent/50 font-mono">
+            /
           </span>{" "}
           Contact
         </h2>
@@ -32,7 +27,7 @@ export default function Contact() {
             </p>
 
             <div className="p-6 rounded-2xl bg-accent/5 border border-accent/10 space-y-4">
-              <h3 className="text-sm font-mono text-accent uppercase tracking-widest font-bold flex items-center gap-2">
+              <h3 className="text-sm font-mono text-accent font-medium flex items-center gap-2">
                 <span className="inline-block w-2 h-2 rounded-full bg-accent"></span>
                 Need my resume?
               </h3>
@@ -45,7 +40,7 @@ export default function Contact() {
 
           <div className="flex flex-col gap-4">
             <OpenAMAButton
-              className="w-full flex items-center justify-between p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-all group"
+              className="w-full flex items-center justify-between p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-colors group"
             >
               <div className="flex items-center gap-3 text-foreground/80 group-hover:text-accent transition-colors">
                 <MessageCircleQuestion size={20} />
@@ -53,13 +48,13 @@ export default function Contact() {
               </div>
               <ArrowUpRight
                 size={18}
-                className="text-foreground/20 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
+                className="text-foreground/20 group-hover:text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-colors"
               />
             </OpenAMAButton>
 
             <a
               href="mailto:eswardudi06@gmail.com"
-              className="flex items-center justify-between p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-all group"
+              className="flex items-center justify-between p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-colors group"
             >
               <div className="flex items-center gap-3 text-foreground/80 group-hover:text-accent transition-colors">
                 <Mail size={20} />
@@ -70,35 +65,6 @@ export default function Contact() {
               </span>
             </a>
 
-            <div className="grid grid-cols-3 gap-4 h-full">
-              <a
-                href="https://github.com/eswar-7116"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-all group gap-2"
-                aria-label="GitHub"
-              >
-                <GitHubIcon className="text-foreground/60 group-hover:text-accent transition-colors" />
-              </a>
-              <a
-                href="https://linkedin.com/in/eswar-dudi"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-all group gap-2"
-                aria-label="LinkedIn"
-              >
-                <LinkedInIcon className="text-foreground/60 group-hover:text-accent transition-colors" />
-              </a>
-              <a
-                href="https://x.com/EswarDudi"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center p-4 rounded-xl bg-foreground/3 border border-foreground/10 hover:border-accent/30 hover:bg-accent/5 transition-all group gap-2"
-                aria-label="X (Twitter)"
-              >
-                <TwitterXIcon className="text-foreground/60 group-hover:text-accent transition-colors" />
-              </a>
-            </div>
           </div>
         </div>
       </div>

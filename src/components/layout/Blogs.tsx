@@ -8,11 +8,11 @@ export default function Blogs() {
     <div className="max-w-5xl mx-auto space-y-12">
       <div className="space-y-6">
         <h2
-          className="text-3xl sm:text-4xl font-bold flex items-center gap-3"
+          className="text-3xl sm:text-4xl font-medium flex items-center gap-3"
           id="blogs-heading"
         >
-          <span className="text-accent underline decoration-accent/30 underline-offset-8">
-            04.
+          <span className="text-accent/50 font-mono">
+            /
           </span>{" "}
           Blogs
         </h2>
@@ -34,7 +34,7 @@ export default function Blogs() {
           <Link
             key={blog.file}
             href={`/blogs/${getSlug(blog)}`}
-            className="flex flex-col p-6 rounded-2xl border border-accent/10 bg-foreground/[0.02] hover-accent-border transition-all group"
+            className="flex flex-col p-6 rounded-2xl border border-accent/10 bg-foreground/[0.02] hover-accent-border transition-colors group"
           >
             <time
               dateTime={blog.date}
@@ -42,7 +42,7 @@ export default function Blogs() {
             >
               {formatDate(blog.date)}
             </time>
-            <h3 className="mt-2 text-lg font-bold group-hover:text-accent transition-colors">
+            <h3 className="mt-2 text-lg font-medium group-hover:text-accent transition-colors">
               {blog.title}
             </h3>
             <p className="mt-3 text-sm text-foreground/60 leading-relaxed flex-1">

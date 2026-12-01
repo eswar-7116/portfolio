@@ -29,12 +29,12 @@ export default function HamburgerToggle({ navLinks }: HamburgerToggleProps) {
 
       {/* Mobile Menu Dropdown */}
       {isOpen && (
-        <div className="absolute top-20 left-4 right-4 bg-background/95 backdrop-blur-xl border border-accent/10 rounded-2xl p-4 shadow-2xl flex flex-col gap-2 animate-slide-down z-50">
+        <div className="absolute top-20 left-4 right-4 bg-background/95 backdrop-blur-xl border border-accent/10 rounded-2xl p-4 flex flex-col gap-2 animate-slide-down z-50">
           {navLinks.map(({ label, href }) => (
             <Link
               key={label}
               href={href}
-              className="w-full py-3 px-4 rounded-xl hover:bg-accent/10 hover:text-accent font-medium transition-all active:scale-95"
+              className="w-full py-3 px-4 rounded-xl hover:bg-accent/10 hover:text-accent font-medium transition-colors active:scale-95"
               onClick={() => setIsOpen(false)}
             >
               {label}

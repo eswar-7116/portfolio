@@ -15,7 +15,7 @@
   --foreground: #f3e9e4;
   --accent: #ffb86b;
   --accent-rgb: 255, 184, 107;
-  --secondary: #a99bdc;
+  --secondary: #a8a29e;
 }
 
 body {
@@ -52,26 +52,10 @@ kbd {
   border-right: 2px solid var(--accent);
   white-space: nowrap;
   overflow: hidden;
-  width: 0;
   animation:
-    typing 3s steps(40, end) infinite,
     cursor 0.75s step-end infinite;
 }
 
-@keyframes typing {
-  0% {
-    width: 0;
-  }
-  50% {
-    width: 100%;
-  }
-  90% {
-    width: 100%;
-  }
-  100% {
-    width: 0;
-  }
-}
 
 @keyframes cursor {
   from,
@@ -105,41 +89,7 @@ kbd {
 }
 
 /* Wiggle animation */
-@keyframes wiggle {
-  0% {
-    transform: rotate(0deg);
-  }
-  15% {
-    transform: rotate(-8deg);
-  }
-  30% {
-    transform: rotate(8deg);
-  }
-  45% {
-    transform: rotate(-8deg);
-  }
-  60% {
-    transform: rotate(8deg);
-  }
-  75% {
-    transform: rotate(-8deg);
-  }
-  100% {
-    transform: rotate(0deg);
-  }
-}
 
-.animate-wiggle {
-  animation: wiggle 3s ease-out infinite;
-}
-@keyframes shine {
-  0% {
-    background-position: 100%;
-  }
-  100% {
-    background-position: -100%;
-  }
-}
 
 /* Shiny button effect */
 .shiny-button {
@@ -147,27 +97,7 @@ kbd {
   overflow: hidden;
 }
 
-.shiny-button::after {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -60%;
-  width: 20%;
-  height: 200%;
-  background: rgba(255, 255, 255, 0.4);
-  transform: rotate(30deg);
-  transition: none;
-  animation: shimmer 3s infinite;
-  filter: blur(5px);
-}
 
-@keyframes shimmer {
-  0%   { left: -60%; opacity: 0; }
-  5%   { left: -60%; opacity: 1; }
-  55%  { left: 140%; opacity: 1; }
-  56%  { opacity: 0; }
-  100% { left: 140%; opacity: 0; }
-}
 
 /* ===== AMA Floating Button ===== */
 .ama-fab {
@@ -183,55 +113,22 @@ kbd {
   justify-content: center;
   background: var(--background);
   color: var(--accent);
-  border: 2px solid var(--accent);
+  border: 1px solid rgba(var(--accent-rgb), 0.4);
   cursor: pointer;
   transition: transform 0.2s ease, background 0.2s ease;
-  animation: ama-glow-pulse 2.5s ease-in-out infinite, ama-breathe 3s ease-in-out infinite;
-  box-shadow:
-    0 0 15px rgba(var(--accent-rgb), 0.25),
-    0 0 30px rgba(var(--accent-rgb), 0.1),
-    0 4px 20px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
 }
 
 .ama-fab:hover {
-  transform: scale(1.1);
   background: var(--accent);
   color: var(--background);
-  box-shadow:
-    0 0 25px rgba(var(--accent-rgb), 0.5),
-    0 0 50px rgba(var(--accent-rgb), 0.2),
-    0 4px 30px rgba(0, 0, 0, 0.5);
 }
 
 .ama-fab:active {
   transform: scale(0.95);
 }
 
-@keyframes ama-glow-pulse {
-  0%, 100% {
-    box-shadow:
-      0 0 15px rgba(var(--accent-rgb), 0.2),
-      0 0 30px rgba(var(--accent-rgb), 0.08),
-      0 4px 20px rgba(0, 0, 0, 0.4);
-    border-color: rgba(var(--accent-rgb), 0.7);
-  }
-  50% {
-    box-shadow:
-      0 0 25px rgba(var(--accent-rgb), 0.45),
-      0 0 50px rgba(var(--accent-rgb), 0.15),
-      0 4px 30px rgba(0, 0, 0, 0.5);
-    border-color: rgba(var(--accent-rgb), 1);
-  }
-}
 
-@keyframes ama-breathe {
-  0%, 100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.05);
-  }
-}
 
 /* ===== AMA Chat Modal ===== */
 .ama-modal {
@@ -251,7 +148,7 @@ kbd {
   overflow: hidden;
   box-shadow:
     0 25px 60px rgba(0, 0, 0, 0.6),
-    0 0 40px rgba(var(--accent-rgb), 0.05);
+    0 0 0 transparent;
   opacity: 0;
   transform: translateY(20px) scale(0.95);
   pointer-events: none;
@@ -359,20 +256,11 @@ kbd {
   border: 1.5px solid rgba(var(--accent-rgb), 0.4);
   cursor: pointer;
   transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
-  animation: music-glow-pulse 3s ease-in-out infinite, music-breathe 4s ease-in-out infinite;
-  box-shadow:
-    0 0 12px rgba(var(--accent-rgb), 0.15),
-    0 0 24px rgba(var(--accent-rgb), 0.06),
-    0 4px 16px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
 }
 
 .music-fab:hover {
-  transform: scale(1.12);
   border-color: var(--accent);
-  box-shadow:
-    0 0 20px rgba(var(--accent-rgb), 0.45),
-    0 0 40px rgba(var(--accent-rgb), 0.15),
-    0 4px 24px rgba(0, 0, 0, 0.5);
 }
 
 .music-fab:active {
@@ -382,51 +270,14 @@ kbd {
 .music-fab--playing {
   border-color: var(--accent);
   background: rgba(var(--accent-rgb), 0.08);
-  animation: music-playing-glow 1.5s ease-in-out infinite;
 }
 
 .music-fab--playing:hover {
   background: rgba(var(--accent-rgb), 0.15);
 }
 
-@keyframes music-glow-pulse {
-  0%, 100% {
-    box-shadow:
-      0 0 12px rgba(var(--accent-rgb), 0.12),
-      0 0 24px rgba(var(--accent-rgb), 0.05),
-      0 4px 16px rgba(0, 0, 0, 0.35);
-    border-color: rgba(var(--accent-rgb), 0.35);
-  }
-  50% {
-    box-shadow:
-      0 0 20px rgba(var(--accent-rgb), 0.35),
-      0 0 40px rgba(var(--accent-rgb), 0.1),
-      0 4px 24px rgba(0, 0, 0, 0.45);
-    border-color: rgba(var(--accent-rgb), 0.8);
-  }
-}
 
-@keyframes music-breathe {
-  0%, 100% { transform: scale(1); }
-  50%      { transform: scale(1.04); }
-}
 
-@keyframes music-playing-glow {
-  0%, 100% {
-    box-shadow:
-      0 0 15px rgba(var(--accent-rgb), 0.3),
-      0 0 35px rgba(var(--accent-rgb), 0.1),
-      0 4px 20px rgba(0, 0, 0, 0.4);
-    border-color: rgba(var(--accent-rgb), 0.7);
-  }
-  50% {
-    box-shadow:
-      0 0 25px rgba(var(--accent-rgb), 0.55),
-      0 0 55px rgba(var(--accent-rgb), 0.2),
-      0 4px 30px rgba(0, 0, 0, 0.5);
-    border-color: var(--accent);
-  }
-}
 
 /* ===== Music Icon & Waves ===== */
 .music-icon {
@@ -571,3 +422,4 @@ kbd {
     display: none;
   }
 }
+

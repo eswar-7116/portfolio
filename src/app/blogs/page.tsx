@@ -24,7 +24,7 @@ export default function BlogPage() {
         <div className="max-w-5xl mx-auto space-y-16 pt-12">
           <header className="flex flex-col lg:flex-row items-center justify-between gap-12">
             <div className="space-y-6 flex-1">
-              <h1 className="text-4xl sm:text-7xl font-bold tracking-tight">
+              <h1 className="text-4xl sm:text-7xl font-medium tracking-tight">
                 My{" "}
                 <span className="text-accent underline decoration-accent/30 underline-offset-8">
                   Blogs
@@ -47,7 +47,7 @@ export default function BlogPage() {
               <li key={blog.file}>
                 <Link
                   href={`/blogs/${getSlug(blog)}`}
-                  className="block p-6 rounded-2xl border border-accent/10 bg-foreground/[0.02] hover-accent-border transition-all group"
+                  className="block p-6 rounded-2xl border border-accent/10 bg-foreground/[0.02] hover-accent-border transition-colors group"
                 >
                   <time
                     dateTime={blog.date}
@@ -55,7 +55,7 @@ export default function BlogPage() {
                   >
                     {formatDate(blog.date)}
                   </time>
-                  <h2 className="mt-2 text-2xl font-bold group-hover:text-accent transition-colors">
+                  <h2 className="mt-2 text-2xl font-medium group-hover:text-accent transition-colors">
                     {blog.title}
                   </h2>
                   <p className="mt-3 text-foreground/60 leading-relaxed">

@@ -6,11 +6,11 @@ export default function Skills() {
     <div className="max-w-5xl mx-auto">
       <div className="space-y-12">
         <h2
-          className="text-3xl sm:text-4xl font-bold flex items-center gap-3"
+          className="text-3xl sm:text-4xl font-medium flex items-center gap-3"
           id="skills-heading"
         >
-          <span className="text-accent underline decoration-accent/30 underline-offset-8">
-            02.
+          <span className="text-accent/50 font-mono">
+            /
           </span>{" "}
           Skills
         </h2>

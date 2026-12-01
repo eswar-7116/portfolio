@@ -19,7 +19,7 @@ const linkifyOptions = (className: string) => ({
 });
 
 const assistantLinkOptions = linkifyOptions(
-  "text-accent underline decoration-accent/30 hover:decoration-accent transition-all",
+  "text-accent underline decoration-accent/30 hover:decoration-accent transition-colors",
 );
 const userLinkOptions = linkifyOptions(
   "underline decoration-background/40 hover:decoration-background",
@@ -210,7 +210,7 @@ export default function AMA() {
 
       {/* Tooltip */}
       <div
-        className="fixed z-998 px-3 py-2 bg-[#1e1e1e] border border-foreground/15 rounded-xl text-xs font-mono text-foreground/90 opacity-0 scale-90 translate-y-2 origin-bottom-right transition-all duration-300 peer-hover:opacity-100 peer-hover:scale-100 peer-hover:translate-y-0 hidden md:flex items-center pointer-events-none shadow-xl"
+        className="fixed z-998 px-3 py-2 bg-[#1e1e1e] border border-foreground/15 rounded-xl text-xs font-mono text-foreground/90 opacity-0 scale-90 translate-y-2 origin-bottom-right transition-colors duration-300 peer-hover:opacity-100 peer- peer-hover:translate-y-0 hidden md:flex items-center pointer-events-none shadow-xl"
         style={{ bottom: "calc(2rem + 65px)", right: "calc(2rem + 45px)" }}
       >
         Ask me about Eswar & his projects
@@ -243,7 +243,7 @@ export default function AMA() {
               <Bot size={16} className="text-accent" />
             </div>
             <div>
-              <h3 className="text-sm font-mono font-bold text-foreground">
+              <h3 className="text-sm font-mono font-medium text-foreground">
                 Ask Me Anything
               </h3>
               <p className="text-[10px] font-mono text-foreground/40">
@@ -254,7 +254,7 @@ export default function AMA() {
           <div className="flex items-center gap-1">
             <button
               onClick={toggleExpanded}
-              className="w-8 h-8 rounded-lg flex items-center justify-center text-foreground/40 hover:text-foreground hover:bg-foreground/5 transition-all"
+              className="w-8 h-8 rounded-lg flex items-center justify-center text-foreground/40 hover:text-foreground hover:bg-foreground/5 transition-colors"
               aria-label={chat.isExpanded ? "Minimize chat" : "Expand chat"}
             >
               {chat.isExpanded ? (
@@ -265,7 +265,7 @@ export default function AMA() {
             </button>
             <button
               onClick={toggleOpen}
-              className="w-8 h-8 rounded-lg flex items-center justify-center text-foreground/40 hover:text-foreground hover:bg-foreground/5 transition-all"
+              className="w-8 h-8 rounded-lg flex items-center justify-center text-foreground/40 hover:text-foreground hover:bg-foreground/5 transition-colors"
               aria-label="Close chat"
             >
               <X size={18} />
@@ -291,7 +291,7 @@ export default function AMA() {
                     key={example}
                     type="button"
                     onClick={() => handleSuggestionClick(example)}
-                    className="text-[11px] font-mono px-3 py-1.5 rounded-lg border border-foreground/5 bg-foreground/2 text-foreground/50 hover:border-accent/30 hover:text-accent transition-all"
+                    className="text-[11px] font-mono px-3 py-1.5 rounded-lg border border-foreground/5 bg-foreground/2 text-foreground/50 hover:border-accent/30 hover:text-accent transition-colors"
                   >
                     {example}
                   </button>
@@ -317,7 +317,7 @@ export default function AMA() {
                           components={{
                             a: ({ ...props }) => (
                               <a
-                                className="text-accent underline decoration-accent/30 hover:decoration-accent transition-all"
+                                className="text-accent underline decoration-accent/30 hover:decoration-accent transition-colors"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 {...props}
@@ -420,7 +420,7 @@ export default function AMA() {
               }
             }}
             placeholder="Ask anything... (Shift+Enter for new line)"
-            className="grow min-h-[40px] max-h-[120px] py-2.5 px-4 rounded-xl bg-foreground/3 border border-foreground/10 focus:border-accent/30 outline-none font-mono text-sm transition-all text-foreground placeholder:text-foreground/25 resize-none ama-scrollbar leading-tight"
+            className="grow min-h-[40px] max-h-[120px] py-2.5 px-4 rounded-xl bg-foreground/3 border border-foreground/10 focus:border-accent/30 outline-none font-mono text-sm transition-colors text-foreground placeholder:text-foreground/25 resize-none ama-scrollbar leading-tight"
             rows={1}
             maxLength={MAX_MESSAGE_CHARS}
             aria-label="Ask a question"
@@ -428,7 +428,7 @@ export default function AMA() {
           />
           <button
             type="submit"
-            className="h-10 w-10 rounded-xl bg-accent text-background flex items-center justify-center hover:bg-accent/90 transition-all hover:scale-105 active:scale-95 disabled:opacity-50 shrink-0"
+            className="h-10 w-10 rounded-xl bg-accent text-background flex items-center justify-center hover:bg-accent/90 transition-colors active:scale-95 disabled:opacity-50 shrink-0"
             disabled={chat.isLoading || !chat.input.trim()}
             aria-label={chat.isLoading ? "Sending" : "Send message"}
           >
