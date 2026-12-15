@@ -5,7 +5,7 @@ const projects: Project[] = [
     title: "Glambdar",
     skills: ["Go", "Docker", "gVisor", "gRPC", "Bun", "Gin", "SQL", "GORM", "Redis", "Rate Limiting", "Serverless", "EWMA"],
     description:
-      "Distributed FaaS platform in Go with gRPC controller/agents, Redis state and gVisor sandboxing. EWMA predictive pre-warming cut cold starts from 590 ms to 230 ms; 0.99 ms warm latency at 2,449 req/s.",
+      "Distributed FaaS platform in Go with gRPC controller/agents, Redis state and gVisor sandboxing. EWMA predictive pre-warming cut cold starts from 590 ms to 230 ms; 0.99 ms warm latency at 2,449 req/s (local benchmarks).",
     github: "https://github.com/eswar-7116/glambdar",
     link: null,
   },
@@ -13,7 +13,7 @@ const projects: Project[] = [
     title: "Agent Gopher",
     skills: ["Go", "Agentic AI", "MCP", "Bubble Tea", "OpenAI API", "Tavily", "Concurrency", "TUI", "HITL"],
     description:
-      "Terminal AI coding agent in Go for any OpenAI-compatible API, with MCP tools, sub-agents, plan mode and diff-preview permissions. Race-clean on 3 OSes; ~1.3 ms diffs over 5,000-line files.",
+      "Terminal AI coding agent in Go for any OpenAI-compatible API, with MCP tools, sub-agents, plan mode and diff-preview permissions. Thread-safe execution layer: 481 ns registry lookups, 200 ns file writes, ~2.3 ms execution overhead.",
     github: "https://github.com/eswar-7116/agent-gopher",
     link: null,
   },
@@ -21,7 +21,7 @@ const projects: Project[] = [
     title: "StreamGuard",
     skills: ["Java", "Spring Boot", "Concurrency", "Anomaly Detection", "EWMA", "Observability", "JMH", "Maven Central"],
     description:
-      "Spring Boot starter on Maven Central for real-time traffic monitoring, anomaly detection and EWMA forecasting. Lock-free aggregator sustains 30.8M events/s with 0% loss; 0.3 µs window queries vs 319 ms rescans.",
+      "Spring Boot starter on Maven Central for real-time traffic monitoring, anomaly detection and EWMA forecasting. Circular bucketed sliding window answers 1M-event window queries in 1.5 µs p50 vs 4.85 ms naive. #1 post of the day on r/SpringBoot.",
     github: "https://github.com/eswar-7116/streamguard",
     link: "https://central.sonatype.com/artifact/io.github.eswar-7116/streamguard-spring-boot-starter",
   },
@@ -45,7 +45,7 @@ const projects: Project[] = [
     "title": "VERITAS",
     "skills": ["Next.js", "Python", "GenAI", "Docker", "Deepfake Detection", "Machine Learning", "FastAPI"],
     "description":
-      "Winner of CMR HackFest 3.0 (GenAI Track). Designed a 4-engine deepfake forensics pipeline and cut app size by 2.8 GB with a custom Docker base image.",
+      "Winner of CMR HackFest 3.0 (GenAI Track). Backend architect: async FastAPI running 4 deepfake-detection engines concurrently, and a custom Docker base image that cut the app image by 2.8 GB.",
     "github": "https://github.com/eswar-7116/genai-media-verifier",
     "link": null
   },

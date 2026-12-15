@@ -8,9 +8,10 @@
       "summary": "Built student-facing products with college faculty and help maintain the infrastructure around the faculty-developed ERP.",
       "highlights": [
         "Built a WhatsApp student bot used by 7,000+ students. It was the original service and is now inactive.",
-        "Later redesigned its backend for a React Native app that replaced the bot and also served 7,000+ users; these are separate user counts, not a combined total.",
+        "Later redesigned its backend for a React Native app that replaced the bot: 7,000+ active students (98%) and 9,281 student and parent accounts, 3.5k–4.5k daily active users (peak 5.4k) and up to ~14M API requests in a day. These are separate user counts from the bot, not a combined total.",
         "The shared backend also runs an admin dashboard; faculty sign in through SSO against the college ERP without a separate login.",
-        "Maintain backups, MySQL database replicas, and the file server for the faculty-developed main ERP; security-test its website and report integration and security issues."
+        "Set up 3 read-only MySQL replicas (2 for backup, 1 serving the app's reads to take load off the main ERP database) and a replicated SeaweedFS file server (2 × 1 TB, S3 API and Filer) holding all academic files.",
+        "Scaled the backend through results-day load spikes by doubling RAM and tuning DB connection pools; security-tested the faculty-developed ERP for brute-force and IDOR exposure and reported the issues."
       ]
     },
     {
@@ -20,8 +21,8 @@
       "toYear": "2026",
       "summary": "Worked across the community's web platform, technical education, and flagship hackathon.",
       "highlights": [
-        "Maintained the official GDG CVR website and improved frontend performance and SEO, reducing load times by 20%.",
-        "Co-organized CodeNyx, a 36-hour national hackathon with 1,400+ registrations and 245 participants; coordinated logistics and distributed 300 complimentary .xyz domains for cloud deployment.",
+        "Maintained the official GDG CVR website and improved frontend performance and SEO, rendering the UI behind the splash animation to cut load times by ~20%.",
+        "Co-organized CodeNyx, a 36-hour national hackathon with 1,400+ registrations and 245 participants; built and deployed its entire website, handled overnight participant requests, and helped distribute 300 complimentary .xyz domains.",
         "Taught Full Stack, Git, and GitHub workshops to 100+ sophomores, earning a 4.43/5 rating; 75.4% praised the clarity of explanations.",
         "Wrote technical blogs about concurrency models and load balancing, and fixed media rendering issues on the TTPOC website."
       ]
