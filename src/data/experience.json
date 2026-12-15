@@ -29,6 +29,15 @@
   ],
   "openSource": [
     {
+      "repository": "Rook",
+      "repositoryUrl": "https://github.com/rook/rook",
+      "number": 18995,
+      "pullRequest": "https://github.com/rook/rook/pull/18995",
+      "title": "Fix reconcile messages in Kubernetes events",
+      "description": "Passed reconcile messages to Eventf as arguments to preserve percent signs and prevent malformed Kubernetes event text.",
+      "status": "Merged"
+    },
+    {
       "repository": "Plasma Audio Visualizer",
       "repositoryUrl": "https://github.com/luisbocanegra/plasma-audio-visualizer",
       "number": 207,
