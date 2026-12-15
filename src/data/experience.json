@@ -29,6 +29,15 @@
   ],
   "openSource": [
     {
+      "repository": "KEDA",
+      "repositoryUrl": "https://github.com/kedacore/keda",
+      "number": 8485,
+      "pullRequest": "https://github.com/kedacore/keda/pull/8485",
+      "title": "Prevent the Prometheus scaler from panicking",
+      "description": "Validated Prometheus sample values and returned an error for non-string responses instead of crashing the KEDA operator.",
+      "status": "Merged"
+    },
+    {
       "repository": "Rook",
       "repositoryUrl": "https://github.com/rook/rook",
       "number": 18995,
