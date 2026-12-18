@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@google/genai": "^1.33.0",
+    "@next/third-parties": "^16.5.3",
     "@number-flow/react": "^0.6.2",
     "@shikijs/rehype": "^4.6.0",
     "linkify-react": "^4.4.0",

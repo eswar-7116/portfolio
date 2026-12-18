@@ -7,6 +7,7 @@ import printEasterEgg from "@/util/egg";
 import { ACCENT, ACCENT_MUTED, THEME_CSS_VARS } from "@/data/theme";
 import AMAWrapper from "@/components/layout/AMAWrapper";
 import MusicPlayerWrapper from "@/components/layout/MusicPlayerWrapper";
+import { GoogleAnalytics } from "@next/third-parties/google";
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -94,6 +95,7 @@ export default function RootLayout({
 
         {children}
       </body>
+      <GoogleAnalytics gaId="G-07L8YYJ1Z5" />
     </html>
   );
 }
