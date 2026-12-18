@@ -30,12 +30,23 @@
   ],
   "openSource": [
     {
+      "repository": "Vitess",
+      "repositoryUrl": "https://github.com/vitessio/vitess",
+      "number": 22504,
+      "pullRequest": "https://github.com/vitessio/vitess/pull/22504",
+      "title": "Refuse a backup on a tablet promoted while it waited for the lock",
+      "about": "Vitess is a system for scaling MySQL databases across many servers.",
+      "description": "Fixed a race where a backup could start on a server that had just become the primary database, taking it offline and blocking writes. The backup now re-checks the server's role before it starts and stops if it is the primary.",
+      "status": "Merged"
+    },
+    {
       "repository": "KEDA",
       "repositoryUrl": "https://github.com/kedacore/keda",
       "number": 8485,
       "pullRequest": "https://github.com/kedacore/keda/pull/8485",
       "title": "Prevent the Prometheus scaler from panicking",
-      "description": "Validated Prometheus sample values and returned an error for non-string responses instead of crashing the KEDA operator.",
+      "about": "KEDA automatically scales apps on Kubernetes based on load, often using metrics from Prometheus.",
+      "description": "Fixed a bug where an unexpected metric value crashed the scaler. It now checks the value and reports a clear error instead.",
       "status": "Merged"
     },
     {
@@ -44,7 +55,8 @@
       "number": 18995,
       "pullRequest": "https://github.com/rook/rook/pull/18995",
       "title": "Fix reconcile messages in Kubernetes events",
-      "description": "Passed reconcile messages to Eventf as arguments to preserve percent signs and prevent malformed Kubernetes event text.",
+      "about": "Rook runs the Ceph storage system on Kubernetes.",
+      "description": "Fixed status messages that showed garbled text whenever they contained a percent sign, by passing the message to the event logger as an argument instead of as a format string.",
       "status": "Merged"
     },
     {
@@ -53,7 +65,8 @@
       "number": 207,
       "pullRequest": "https://github.com/luisbocanegra/plasma-audio-visualizer/pull/207",
       "title": "Stop CAVA when the widget is removed in edit mode",
-      "description": "Fixed the CAVA process lifecycle when removing the widget while in edit mode.",
+      "about": "Plasma Audio Visualizer is a KDE desktop widget that shows music as animated bars, using the CAVA audio tool.",
+      "description": "Fixed a bug where CAVA kept running in the background after the widget was removed while editing the desktop.",
       "status": "Merged"
     },
     {
@@ -62,7 +75,8 @@
       "number": 278,
       "pullRequest": "https://github.com/charmbracelet/fantasy/pull/278",
       "title": "Fix Vertex AI function-call errors",
-      "description": "Omitted the function-call ID for Vertex AI to prevent an HTTP 400 error.",
+      "about": "Fantasy is a Go library for building AI agents on top of different AI model providers.",
+      "description": "Fixed an HTTP 400 error when calling Google's Vertex AI by leaving out a function-call ID that Vertex AI does not accept.",
       "status": "Merged"
     },
     {
@@ -71,7 +85,8 @@
       "number": 5465,
       "pullRequest": "https://github.com/LibreSign/libresign/pull/5465",
       "title": "Add missing Composer paths to Dependabot config",
-      "description": "Updated Dependabot configuration to include missing Composer paths.",
+      "about": "LibreSign is an open-source app for digitally signing documents.",
+      "description": "Updated its Dependabot setup, the bot that opens automatic dependency-update PRs, so it also watches the project's PHP (Composer) dependency folders it had been missing.",
       "status": "Merged"
     }
   ]

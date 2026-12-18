@@ -122,9 +122,19 @@ export default function Experience() {
               <h4 className="mb-3 text-lg font-medium leading-snug transition-colors group-hover:text-accent">
                 {contribution.title}
               </h4>
-              <p className="mb-6 grow font-body leading-relaxed text-foreground/65">
-                {contribution.description}
-              </p>
+              <div className="mb-6 grow space-y-3 font-body leading-relaxed">
+                <p className="text-sm text-foreground/45">
+                  {contribution.about}
+                </p>
+                <div>
+                  <span className="mb-1 block font-mono text-xs uppercase tracking-wide text-accent/75">
+                    What I fixed
+                  </span>
+                  <p className="text-foreground/65">
+                    {contribution.description}
+                  </p>
+                </div>
+              </div>
               <a
                 href={contribution.pullRequest}
                 target="_blank"

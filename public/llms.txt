@@ -26,6 +26,7 @@ The full list is on the [Projects page](https://eswardudi.vercel.app/projects).
 - **Web Member, GDG on Campus CVRCOE (2025–2026)** – Maintained and optimized the official website, reducing load times by ~20%; co-organized CodeNyx, a 36-hour national hackathon with 1,400+ registrations and 245 participants, and built and deployed its website; distributed 300 complimentary .xyz domains; taught Full Stack, Git and GitHub workshops to 100+ sophomores (4.43/5 rating); and wrote technical blogs on concurrency and load balancing.
 
 ## Open-Source Contributions
+- **[Vitess](https://github.com/vitessio/vitess)** – [Merged PR #22504](https://github.com/vitessio/vitess/pull/22504): Refuse a backup on a tablet promoted while it waited for the action lock.
 - **[KEDA](https://github.com/kedacore/keda)** – [Merged PR #8485](https://github.com/kedacore/keda/pull/8485): Prevent the Prometheus scaler from panicking on non-string sample values.
 - **[Rook](https://github.com/rook/rook)** – [Merged PR #18995](https://github.com/rook/rook/pull/18995): Fix reconcile messages in Kubernetes events.
 - **[Plasma Audio Visualizer](https://github.com/luisbocanegra/plasma-audio-visualizer)** – [Merged PR #207](https://github.com/luisbocanegra/plasma-audio-visualizer/pull/207): Stop CAVA when the widget is removed in edit mode.
