@@ -101,7 +101,7 @@ export default function Experience() {
         </div>
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {experience.openSource.map((contribution) => (
+          {experience.openSource.slice(0, 3).map((contribution) => (
             <article
               key={contribution.pullRequest}
               className="group flex flex-col rounded-2xl border border-foreground/10 bg-foreground/2 p-6 transition-colors hover:border-accent/30"
